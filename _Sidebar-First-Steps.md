@@ -3,5 +3,5 @@
 
 ## Documentation
 ### Dimensions
-1. [Vector2](https://example.com)
-2. [Zone](https://example.com)
+1. [Vector2](https://github.com/CMakerA/WiSync/wiki/Vector2)
+2. [Zone](https://github.com/CMakerA/WiSync/wiki/Zone)
