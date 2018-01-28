@@ -1,1 +1,1 @@
-1. Getting Started
+1. [Getting Started](https://github.com/CMakerA/WiSync/wiki/Getting-Started)
