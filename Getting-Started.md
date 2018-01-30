@@ -1,3 +1,8 @@
+# Clone the repo
+Run `git clone http://github.com/CMakerA/WiSync.git`, and wait for the download.
+
+Then, enter the directory
+# Start Coding
 The most simple code you can write is
 ```python
 from UI import *
