@@ -11,3 +11,9 @@ Run the `clone` file that you downloaded in the previous section.
 Run `git clone http://github.com/CMakerA/WiSync.git`, and wait for the download.
 ## Method 3 (No git)
 Go to the [Repository](https://github.com/CMakerA/WiSync/releases/tag/Developer), and click the green _"Clone or Download"_ button, on the dropdown, press _"Download ZIP"_
+
+# Getting Started
+Now you can choose between developing an UI, or helping improving the library.
+
+To get to the _UI Developers guide_, you can go [Here](https://github.com/CMakerA/WiSync/wiki/UI-Designers---Getting-Started)
+To get to the _Library Developers guide_, you can go [Here](https://github.com/CMakerA/WiSync/wiki/Not-Yet-Ready)
