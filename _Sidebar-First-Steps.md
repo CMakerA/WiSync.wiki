@@ -1,5 +1,6 @@
 ## First Steps
 1. [Getting Started](https://github.com/CMakerA/WiSync/wiki/Getting-Started)
+2. [UI Designers Getting Started](https://github.com/CMakerA/WiSync/wiki/UI-Designers---Getting-Started)
 
 ## Documentation
 ### Dimensions
