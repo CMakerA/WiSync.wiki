@@ -24,8 +24,31 @@ To use it, you have to initialize the class. And add it to a window with:
 <window>.add(<element>)
 ```
 
+# Label
+The _Label_ class is a child of the UIElement class. The initializer is: `def __init__(self, position: Position, text: str, text_color: Color = Colors.black, font: Font = Fonts.comic_sans)`.
+
+This is the most simple UIElement, as you only have to specify the position and text of the label, and optionally, the text color and the font.
+
+For example:
+```python
+label = Label(Position(20, 20), "This is a label")
+```
+
+A full window example:
+```python
+from elements import *
+from Dimensions import *
+
+window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
+
+label = Label(Position(20, 20), "This is a label")
+window.add(label)
+
+window.start()
+```
+
 # Button
-The _Button_ class is a child of the UIElement class. The initializer is: `def __init__(self, size: Size, position: Position, text: str, theme: UIThemes, font: Font = Font(Fonts.comic_sans.name, 15)):`.
+The _Button_ class is a child of the UIElement class. The initializer is: `def __init__(self, size: Size, position: Position, text: str, theme: UIThemes, font: Font = Font(Fonts.comic_sans.name, 15))`.
 
 For example:
 ```python
