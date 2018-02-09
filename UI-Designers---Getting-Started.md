@@ -1,0 +1,46 @@
+# Start Coding
+The most simple code you can write is
+```python
+from elements import *
+from Dimensions import *
+
+window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
+
+window.start()
+```
+This code just imports all the libraries, in the first line: `from elements import *`
+
+You also have to import the Dimensions class, to use the Vector2, Size and Position classes.
+
+Then, it creates a window, with a size of 700 by 500 `Vector2(700, 500)`, with the title `"New Window"` and with a gray background: `Colors.dark_gray`
+
+Finally, the only thing you have to do is to start up the window. Simply run `window.start()`, and the library will do it all for you.
+
+# UIElement
+To create any element of the UI, the method is the same, but you have to change some parameters on the constructor.
+
+To use it, you have to initialize the class. And add it to a window with:
+```python
+_<window>_.add(_<element>_)
+```
+
+# Button
+The _Button_ class is a child of the UIElement class. The initializer is: `def __init__(self, size: Size, position: Position, text: str, theme: UIThemes, font: Font = Font(Fonts.comic_sans.name, 15)):`.
+
+For example:
+```python
+button = Button(Size(100, 35), Position(20, 20), "New Button", UIThemes.light)
+```
+
+A full window example:
+```python
+from elements import *
+from Dimensions import *
+
+window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
+
+button = Button(Size(100, 35), Position(10, 10), "New Button", UIThemes.light)
+window.add(button)
+
+window.start()
+```
