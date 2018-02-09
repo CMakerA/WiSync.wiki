@@ -16,4 +16,5 @@ Go to the [Repository](https://github.com/CMakerA/WiSync/releases/tag/Developer)
 Now you can choose between developing an UI, or helping improving the library.
 
 To get to the _UI Developers guide_, you can go [Here](https://github.com/CMakerA/WiSync/wiki/UI-Designers---Getting-Started)
+
 To get to the _Library Developers guide_, you can go [Here](https://github.com/CMakerA/WiSync/wiki/Not-Yet-Ready)
