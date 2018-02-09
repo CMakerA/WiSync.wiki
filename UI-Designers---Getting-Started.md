@@ -3,6 +3,7 @@ The most simple code you can write is
 ```python
 from elements import *
 from Dimensions import *
+from Color import *
 
 window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
 
@@ -38,6 +39,7 @@ A full window example:
 ```python
 from elements import *
 from Dimensions import *
+from Color import *
 
 window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
 
@@ -59,11 +61,45 @@ A full window example:
 ```python
 from elements import *
 from Dimensions import *
+from Color import *
 
 window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
 
 button = Button(Size(100, 35), Position(10, 10), "New Button", UIThemes.light)
 window.add(button)
+
+window.start()
+```
+
+# Panel
+The _Panel_ class is a child of the UIElement class. The initializer is: `def __init__(self, position: Position, size: Size, background_color: Color)`.
+
+The initializer of this class is pretty simple, it's like creating a rectangle, but it has an extra. You can add elements to it.
+
+To use the self defined colors, you need to import the `Color` library. You can do it with:
+```python
+from Color import *
+```
+
+For example:
+```python
+panel = Panel(Size(300, 130), Position(10, 10), Colors.red)
+```
+
+A full window example:
+```python
+from elements import *
+from Dimensions import *
+from Color import *
+
+window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
+
+panel = Panel(Size(300, 130), Position(10, 10), Colors.red)
+
+button = Button(Size(100, 35), Position(10, 10), "New Button", UIThemes.light)
+panel.add(button)
+
+window.add(panel)
 
 window.start()
 ```
