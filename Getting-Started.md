@@ -11,19 +11,3 @@ Run the `clone` file that you downloaded in the previous section.
 Run `git clone http://github.com/CMakerA/WiSync.git`, and wait for the download.
 ## Method 3 (No git)
 Go to the [Repository](https://github.com/CMakerA/WiSync/releases/tag/Developer), and click the green _"Clone or Download"_ button, on the dropdown, press _"Download ZIP"_
-
-Then, enter the directory
-# Start Coding
-The most simple code you can write is
-```python
-from UI import *
-
-window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
-
-window.start()
-```
-This code just imports all the libraries, in the first line: `from UI import *`
-
-Then, it creates a window, with a size of 700 by 500 `Vector2(700, 500)`, with the title `"New Window"` and with a gray background: `Colors.dark_gray`
-
-Finally, the only thing you have to do is to start up the window. Simply run `window.start()`, and the library will do it all for you
