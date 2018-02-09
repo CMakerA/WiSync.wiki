@@ -71,6 +71,32 @@ window.add(button)
 window.start()
 ```
 
+# Textbox
+The _Textbox_ class is a child of the UIElement class. The initializer is: `def __init__(self, size: Size, position: Position, text: str, font: Font = None, password_char: str = None)`.
+
+For example:
+```python
+textbox = TextBox(Size(150, 40), Position(10, 10), "textbox")
+```
+
+You can set a custom font in the _font_ parameter.
+
+If you want to use the textbox for a password input, you can specify the _password_char_ element.
+
+A full window example:
+```python
+from elements import *
+from Dimensions import *
+from Color import *
+
+window = Window(Vector2(700, 500), "New window", Colors.dark_gray)
+
+button = Button(Size(100, 35), Position(10, 10), "New Button", UIThemes.light)
+window.add(button)
+
+window.start()
+```
+
 # Panel
 The _Panel_ class is a child of the UIElement class. The initializer is: `def __init__(self, position: Position, size: Size, background_color: Color)`.
 
