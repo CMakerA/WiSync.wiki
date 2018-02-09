@@ -21,7 +21,7 @@ To create any element of the UI, the method is the same, but you have to change 
 
 To use it, you have to initialize the class. And add it to a window with:
 ```python
-__<window>__.add(__<element>__)
+<window>.add(<element>)
 ```
 
 # Button
